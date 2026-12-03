@@ -53,7 +53,11 @@ The entire project can be tested using `test_everything.sh`.
 
 This superproject contains all code relevant to my doctoral thesis (not yet published) and the following publications:
 
-1. Collective excitations in competing phases in two and three dimensions, J. Althüser & G. S. Uhrig, Physical Review B 109, 205153 (2024), https://doi.org/10.1103/PhysRevB.109.205153
-1. Collective modes in superconductors including Coulomb repulsion, J. Althüser & G. S. Uhrig, SciPost Physics 19, 067 (2025), https://doi.org/10.21468/SciPostPhys.19.3.067
-1. Enhanced Superconductivity in Proximity to Peaks in Densities of States, J. Althüser, I. M. Eremin & G. S. Uhrig, (preprint) arXiv:2512.11451 (2025), https://doi.org/10.48550/arXiv.2512.11451
-1. Secondary Collective Excitations in Intermediate to Strong-Coupling Superconductors, J. Althüser & G. S. Uhrig, (preprint) arXiv:2605.20059 (2026), https://doi.org/10.48550/arXiv.2605.20059
+- Collective excitations in competing phases in two and three dimensions, J. Althüser & G. S. Uhrig, 
+ 		Physical Review B 109, 205153 (2024), https://doi.org/10.1103/PhysRevB.109.205153
+- Collective modes in superconductors including Coulomb repulsion, J. Althüser & G. S. Uhrig, 
+ 		SciPost Physics 19, 067 (2025) https://doi.org/10.21468/SciPostPhys.19.3.067
+- Enhanced Superconductivity in Proximity to Peaks in Densities of States, J. Althüser, I. M. Eremin & G. S. Uhrig,
+ 		Physical Review Research 8, 033291 (2026) https://doi.org/10.1103/xbsf-8l6q 
+- Secondary Collective Excitations in Intermediate to Strong-Coupling Superconductors, J. Althüser & G. S. Uhrig, 
+ 		Superconductor Science and Technology 39, 105028 (2026) https://doi.org/10.1088/1361-6668/aeaf1d
