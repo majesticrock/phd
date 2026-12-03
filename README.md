@@ -4,7 +4,7 @@ Computing spectral functions is a demanding task. Here, the iterated equations o
 Employing the method involves calculating various commutators and the reduction of high-order expectation values to computable bilinear expressions using Wick's theorem.
 This daunting task is handled by the [symbolic_operators](PhdUtility/symbolic_operators/README.md) sublibrary located in `PhdUtility`.
 
-The algorithms derived in [Ref. 1](https://doi.org/10.1103/PhysRevB.109.205153) and [Ref. 4](https://doi.org/10.48550/arXiv.2605.20059) are implemented in the [iEoM](PhdUtility/iEoM/README.md) sublibrary also located in `PhdUtility`.
+The algorithms derived in [Ref. 1](https://doi.org/10.1103/PhysRevB.109.205153) and [Ref. 4](https://doi.org/10.1088/1361-6668/aeaf1d) are implemented in the [iEoM](PhdUtility/iEoM/README.md) sublibrary also located in `PhdUtility`.
 
 The sublibrary [utility](PhdUtility/utility/README.md) (also located in `PhdUtility`) contains various functionality that is reused throughout the projects.
 
@@ -53,11 +53,11 @@ The entire project can be tested using `test_everything.sh`.
 
 This superproject contains all code relevant to my doctoral thesis (not yet published) and the following publications:
 
-- Collective excitations in competing phases in two and three dimensions, J. Althüser & G. S. Uhrig, 
+1. Collective excitations in competing phases in two and three dimensions, J. Althüser & G. S. Uhrig, 
  		Physical Review B 109, 205153 (2024), https://doi.org/10.1103/PhysRevB.109.205153
-- Collective modes in superconductors including Coulomb repulsion, J. Althüser & G. S. Uhrig, 
+1. Collective modes in superconductors including Coulomb repulsion, J. Althüser & G. S. Uhrig, 
  		SciPost Physics 19, 067 (2025) https://doi.org/10.21468/SciPostPhys.19.3.067
-- Enhanced Superconductivity in Proximity to Peaks in Densities of States, J. Althüser, I. M. Eremin & G. S. Uhrig,
+1. Enhanced Superconductivity in Proximity to Peaks in Densities of States, J. Althüser, I. M. Eremin & G. S. Uhrig,
  		Physical Review Research 8, 033291 (2026) https://doi.org/10.1103/xbsf-8l6q 
-- Secondary Collective Excitations in Intermediate to Strong-Coupling Superconductors, J. Althüser & G. S. Uhrig, 
+1. Secondary Collective Excitations in Intermediate to Strong-Coupling Superconductors, J. Althüser & G. S. Uhrig, 
  		Superconductor Science and Technology 39, 105028 (2026) https://doi.org/10.1088/1361-6668/aeaf1d
