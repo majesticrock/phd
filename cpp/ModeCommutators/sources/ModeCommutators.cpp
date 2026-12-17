@@ -30,14 +30,11 @@ TermCollector get_hamiltonian() {
 int main(int argc, char** argv) {
     TermCollector hamiltonian = get_hamiltonian();
 
-    const TermCollector pc_term =
-        TermCollector({Term(1, std::vector<Operator>({c_k_dagger, c_minus_k_dagger}))});
-    const TermCollector higgs_term =
-        TermCollector({Term(1, std::vector<Operator>({c_minus_k, c_k})),
-                           Term(1, std::vector<Operator>({c_k_dagger, c_minus_k_dagger}))});
-    const TermCollector number_term =
-        TermCollector({Term(1, std::vector<Operator>({c_minus_k_dagger, c_minus_k})),
-                           Term(1, std::vector<Operator>({c_k_dagger, c_k}))});
+    const TermCollector pc_term = TermCollector({Term(1, std::vector<Operator>({c_k_dagger, c_minus_k_dagger}))});
+    const TermCollector higgs_term = TermCollector({Term(1, std::vector<Operator>({c_minus_k, c_k})),
+                                                    Term(1, std::vector<Operator>({c_k_dagger, c_minus_k_dagger}))});
+    const TermCollector number_term = TermCollector({Term(1, std::vector<Operator>({c_minus_k_dagger, c_minus_k})),
+                                                     Term(1, std::vector<Operator>({c_k_dagger, c_k}))});
 
     const TermCollector delta_k_operator = TermCollector(
         {Term(1,
